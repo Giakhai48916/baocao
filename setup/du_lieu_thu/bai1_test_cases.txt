@@ -1,0 +1,27 @@
+BO DU LIEU THU NGHIEM - BAI TOAN 1 (LIET KE UOC SO NGUYEN DUONG)
+Tuong ung voi Bang 4.1 trong bao cao BAOCAO_TranGiaKhai_110124081.docx
+=======================================================================
+
+Bo thu 1 (Bien nho nhat):
+  n = 1
+  Ket qua mong doi (1 uoc): 1
+
+Bo thu 2 (Chinh phuong nho):
+  n = 4
+  Ket qua mong doi (3 uoc): 1 2 4
+
+Bo thu 3 (Hop so chuan):
+  n = 24
+  Ket qua mong doi (8 uoc): 1 2 3 4 6 8 12 24
+
+Bo thu 4 (Chinh phuong lon):
+  n = 36
+  Ket qua mong doi (9 uoc): 1 2 3 4 6 9 12 18 36
+
+Bo thu 5 (So nguyen to):
+  n = 41
+  Ket qua mong doi (2 uoc): 1 41
+
+Bo thu 6 (Hop so nhieu uoc):
+  n = 84
+  Ket qua mong doi (12 uoc): 1 2 3 4 6 7 12 14 21 28 42 84

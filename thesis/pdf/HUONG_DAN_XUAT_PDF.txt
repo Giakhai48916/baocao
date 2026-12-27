@@ -1,0 +1,8 @@
+HƯỚNG DẪN XUẤT FILE BÁO CÁO PDF VÀO THƯ MỤC NÀY
+================================================
+Để giữ nguyên tuyệt đối bố cục, font chữ, công thức và số trang trong Microsoft Word:
+1. Mở file: thesis/doc/BAOCAO_TranGiaKhai_110124081.docx bằng Microsoft Word.
+2. Nhấn Ctrl + A -> F9 -> chọn "Update entire table" để cập nhật Mục lục, Danh mục bảng/hình (nếu cần).
+3. Vào File -> Save As -> chọn định dạng PDF (*.pdf).
+4. Bấm Options... -> tích chọn "Create bookmarks using: Headings" -> OK.
+5. Lưu thành: thesis/pdf/BAOCAO_TranGiaKhai_110124081.pdf

@@ -1,0 +1,33 @@
+BO DU LIEU THU NGHIEM - BAI TOAN 2 (TIM CAP SO CO TONG X - 2SUM)
+Tuong ung voi Bang 4.2 trong bao cao BAOCAO_TranGiaKhai_110124081.docx
+=======================================================================
+
+Bo thu 1 (Vi du chuan):
+  n = 8, x = 12
+  a = 1 4 5 6 7 9 9 10
+  Ket qua mong doi: 5 + 7 = 12
+
+Bo thu 2 (Vo nghiem - co phan tu bang x/2 nhung chi 1 lan):
+  n = 4, x = 10
+  a = 2 4 5 9
+  Ket qua mong doi: Khong ton tai cap so co tong bang 10
+
+Bo thu 3 (Mang nho co nghiem):
+  n = 4, x = 13
+  a = 2 4 5 9
+  Ket qua mong doi: 4 + 9 = 13
+
+Bo thu 4 (Mang chua sap xep):
+  n = 5, x = 10
+  a = 15 2 8 1 9
+  Ket qua mong doi: O(n^2) -> 2 + 8 = 10 | O(n log n) -> 1 + 9 = 10
+
+Bo thu 5 (Mang co so am va so 0):
+  n = 5, x = 3
+  a = -5 0 3 8 12
+  Ket qua mong doi: -5 + 8 = 3
+
+Bo thu 6 (Hai phan tu trung gia tri bang x/2):
+  n = 4, x = 10
+  a = 3 5 5 8
+  Ket qua mong doi: 5 + 5 = 10

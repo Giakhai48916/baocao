@@ -1,0 +1,39 @@
+HƯỚNG DẪN CÀI ĐẶT, BIÊN DỊCH VÀ CHẠY DỮ LIỆU THỬ NGHIỆM
+Đồ án Cơ sở ngành: Ứng dụng phương pháp vét cạn để giải một số bài toán
+SVTH: Trần Gia Khải | MSSV: 110124081 | Lớp: DA24TTA | GVHD: Lê Minh Tự
+========================================================================
+
+1. MÔI TRƯỜNG YÊU CẦU
+   - Hệ điều hành: Windows (hoặc Linux/macOS có cài g++ hỗ trợ C++11).
+   - Trình biên dịch khuyến nghị: Embarcadero Dev-C++ 6.3 (bản kèm TDM-GCC 9.2.0 64-bit)
+     hoặc bất kỳ bộ biên dịch g++ nào hỗ trợ chuẩn C++11 trở lên.
+   - Không cần cài thêm thư viện ngoài (chỉ dùng STL chuẩn: <iostream>, <vector>,
+     <algorithm>, <chrono>, <random>, <iomanip>).
+
+2. CÁCH BIÊN DỊCH TỪ MÃ NGUỒN (scr/DeancosoGiaKhai.cpp)
+   - Trên Dev-C++ 6.3:
+       + Lưu mã nguồn trong đường dẫn không dấu (ví dụ: D:\DoAnCSN\).
+       + Mở scr\DeancosoGiaKhai.cpp, kiểm tra bộ biên dịch là TDM-GCC 9.2.0 64-bit Release.
+       + Nhấn F11 (Compile & Run) để tạo tệp thực thi DeancosoGiaKhai.exe.
+       + (Tùy chọn) Sao chép DeancosoGiaKhai.exe vào thư mục setup\ này khi nộp bài.
+   - Bằng dòng lệnh g++:
+       g++ -std=c++11 -O2 -Wall scr/DeancosoGiaKhai.cpp -o setup/DeancosoGiaKhai.exe
+
+3. SƠ ĐỒ TRIỂN KHAI VÀ CHẠY THỬ
+   [scr/DeancosoGiaKhai.cpp]
+              |
+              v  (Biên dịch g++ -std=c++11 -O2)
+   [setup/DeancosoGiaKhai.exe]  <--  [setup/du_lieu_thu/bai1_test_cases.txt]
+              |                      [setup/du_lieu_thu/bai2_test_cases.txt]
+              v
+   Menu Console:
+     1 -> Bài toán 1: Liệt kê ước số dương (O(n) và O(sqrt(n)))
+     2 -> Bài toán 2: Tìm cặp số có tổng x (2SUM: O(n^2) và O(n log n))
+     3 -> Thực nghiệm tự động đo thời gian chạy (nhánh 1: Bài toán 1; nhánh 2: Bài toán 2)
+     0 -> Thoát chương trình
+
+4. LƯU Ý KHI DEMO
+   - Ở Bài toán 1, nếu nhập n > 10^9, chương trình sẽ tự bỏ qua nhánh vét cạn O(n)
+     để tránh treo máy và chỉ chạy nhánh tối ưu O(sqrt(n)).
+   - Các bộ thử mẫu đối chiếu đúng với Bảng 4.1 và Bảng 4.2 trong báo cáo nằm tại
+     thư mục setup/du_lieu_thu/.

@@ -1,0 +1,12 @@
+# File tam cua trinh soan thao va he dieu hanh
+*.swp
+*.swo
+*~
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# File object tam khi bien dich
+*.o
+*.obj
